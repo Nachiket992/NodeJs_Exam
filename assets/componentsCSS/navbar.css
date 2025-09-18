@@ -1,0 +1,168 @@
+/* //////// NAVBAR //////// */
+
+.navbar {
+    height: auto;
+    width: 100dvw;
+    position: sticky;
+    top: 24px;
+    padding: 0px 24px;
+    margin-bottom: 48px;
+    z-index: 3;
+    transition: 0.5s all ease;
+}
+
+.activNavbar {
+    top: 0px;
+    padding: 0px;
+    transition: 0.5s all ease 0.1s;
+}
+
+.activNavbar > nav {
+    border-radius: 0px;
+    transition: 0.4s all ease;
+}
+
+nav {
+    height: 60px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    border-radius: 12px;
+    padding: 0px 18px;
+    transition: 0.4s all ease;
+}
+    
+nav > h1 {
+    color: #ff4364;
+    font-size: 1.5rem;
+}
+
+nav > ul {
+    height: 28px;
+    width: auto;
+    display: flex;
+    align-items: center;
+    list-style: none;
+}
+
+nav > ul > li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    margin-left: 18px;
+}
+
+nav > ul > li::before {
+    content: "";
+    height: 2px;
+    width: 0%;
+    display: block;
+    background-color: #ff4364;
+    position: relative;
+    top: -4px;
+    transition: 0.5s all ease;
+}
+
+nav > ul > li::after {
+    content: "";
+    height: 2px;
+    width: 0%;
+    display: block;
+    background-color: #ff4364;
+    position: relative;
+    bottom: -4px;
+    transition: 0.5s all ease;
+}
+
+nav > ul > li:hover::before,
+nav > ul > li:hover::after {
+    width: 100%;
+    transition: 0.5s all ease;
+}
+
+nav > ul p {
+    color: #ff4364;
+    background-color: transparent;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 8px;
+    padding: 5px 12px;
+    transition: 0.4s all ease;
+}
+
+nav > ul > li:hover > p {
+    color: white;
+    background-color: #ff4364;
+    transition: 0.4s all ease;
+}
+
+nav > label {
+    height: 32px;
+    width: 32px;
+    display: none;
+    cursor: pointer;
+}
+
+nav > label > img:nth-child(1) {
+    height: 100%;
+    width: 100%;
+    transition: 0.3s all ease 0.2s;
+}
+
+nav > label > img:nth-child(2) {
+    height: 0%;
+    width: 0%;
+    transition: 0.3s all ease;
+}
+
+#hamburgerToggle:checked ~ .navbar > nav > label > img:nth-child(1) {
+    height: 0%;
+    width: 0%;
+    transition: 0.3s all ease;
+}
+
+#hamburgerToggle:checked ~ .navbar > nav > label > img:nth-child(2) {
+    height: 100%;
+    width: 100%;
+    transition: 0.3s all ease 0.2s;
+}
+
+/* //////// NAVBAR //////// */
+
+
+@media (max-width : 768px) {
+
+    .navbar {
+        top: 0px;
+        padding: 0px;
+        margin-bottom: 24px;
+    }
+
+    nav {
+        border-radius: 0px;
+    }
+
+}
+
+@media (max-width : 680px) {
+    
+    nav > ul {
+        display: none;
+    }
+
+    nav > label {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+}
+
+@media (max-width : 320px) {
+    .sidebar {
+        width: 100%;
+    }
+}

@@ -1,0 +1,31 @@
+*{
+    font-family: "Roboto", sans-serif;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    height: 100dvh;
+    width: 100dvw;
+    background-image: url("../images/background.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    overflow: hidden;
+}
+
+#main {
+    height: 100dvh;
+    width: 100dvw;
+    overflow-x: hidden;
+    overflow-y: scroll;
+}
+
+#main::-webkit-scrollbar {
+    display: none;
+}
+
+#hamburgerToggle {
+    display: none;
+}

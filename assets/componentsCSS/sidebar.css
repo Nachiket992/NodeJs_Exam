@@ -1,0 +1,87 @@
+/* //////// SIDEBAR //////// */
+
+.sidebarOverlay {
+    height: 100dvh;
+    width: 100dvw;
+    display: none;
+    background-color: rgba(0, 0, 0, 0);
+    position: absolute;
+    top: 0px;
+    pointer-events: none;
+    transition: 0.5s all ease;
+}
+
+
+.sidebar {
+    height: 100dvh;
+    width: 320px;
+    position: absolute;
+    top: 60px;
+    left: -320px;
+    padding-bottom: 60px;
+    z-index: 3;
+    transition: 0.4s all ease;
+}
+
+.sidebar > ul {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    background-color: #fff;
+    list-style: none;
+}
+
+.sidebar > ul > li {
+    height: 48px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 16px;
+}
+
+.sidebar > ul > li > img {
+    height: 0px;
+    width: 0px;
+    margin-right: 0px;
+    transition: 0.2s all ease;
+}
+
+.sidebar > ul > li:hover > img { 
+    height: 24px;
+    width: 24px;
+    margin-right: 6px;
+    transition: 0.2s all ease;
+}
+
+.sidebar > ul > li > p {
+    color: #ff4364;
+    font-size: 1.5rem;
+}
+
+#hamburgerToggle:checked ~ .sidebar {
+    left: 0px;
+    transition: 0.4s all ease 0.2s;
+}
+
+#hamburgerToggle:checked ~ .sidebarOverlay {
+    background-color: rgba(0, 0, 0, 0.6);
+    pointer-events: auto;
+    transition: 0.5s all ease;
+}
+
+/* //////// SIDEBAR //////// */
+
+@media (max-width : 680px) {
+
+    .sidebarOverlay {
+        display: block;
+    }
+
+}
+
+@media (max-width : 320px) {
+    .sidebar {
+        width: 100%;
+    }
+}
